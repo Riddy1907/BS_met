@@ -1,0 +1,372 @@
+/home/ridvan/BS_MET_Aufgabe/cmake-build-debug/BS_MET_Aufgabe
+Anzahl Befehle eingeben: 5
+1. Befehl eingeben: ps ax
+2. Befehl eingeben: ls -al
+3. Befehl eingeben: sleep 4
+4. Befehl eingeben: firefox
+5. Befehl eingeben: sleep 10
+ausgabe:ps ax
+ausgabe:ls -al
+ausgabe:sleep 4
+ausgabe:firefox
+ausgabe:sleep 10
+Created new process with pid : 40668 and tid : 0
+Created new process with pid : 40670 and tid : 3
+Created new process with pid : 40671 and tid : 4
+Created new process with pid : 40672 and tid : 2
+Created new process with pid : 40674 and tid : 1
+total 320
+drwxrwxr-x 4 ridvan ridvan   4096 Feb 19 13:55 .
+drwxrwxr-x 4 ridvan ridvan   4096 Feb 19 13:55 ..
+-rwxrwxr-x 1 ridvan ridvan 240208 Feb 19 13:55 BS_MET_Aufgabe
+-rw-rw-r-- 1 ridvan ridvan   5294 Feb 18 17:32 BS_MET_Aufgabe.cbp
+-rw-rw-r-- 1 ridvan ridvan  45834 Feb 18 17:32 CMakeCache.txt
+drwxrwxr-x 5 ridvan ridvan   4096 Feb 19 13:55 CMakeFiles
+-rw-rw-r-- 1 ridvan ridvan   1523 Feb 15 13:05 cmake_install.cmake
+-rw-rw-r-- 1 ridvan ridvan   5411 Feb 18 17:32 Makefile
+drwxrwxr-x 3 ridvan ridvan   4096 Feb 15 13:05 Testing
+Der Prozess 40672 hat 3 ms gebraucht.
+Longest process with PID: 40672 //Duration: 3 ms.
+Shortest process with PID 40672 //Duration: 3 ms.
+    PID TTY      STAT   TIME COMMAND
+      1 ?        Ss     0:05 /sbin/init auto noprompt
+      2 ?        S      0:00 [kthreadd]
+      3 ?        I<     0:00 [rcu_gp]
+      4 ?        I<     0:00 [rcu_par_gp]
+      6 ?        I<     0:00 [kworker/0:0H-kblockd]
+      9 ?        I<     0:00 [mm_percpu_wq]
+     10 ?        S      0:02 [ksoftirqd/0]
+     11 ?        I      1:16 [rcu_sched]
+     12 ?        S      0:02 [migration/0]
+     13 ?        S      0:00 [idle_inject/0]
+     14 ?        S      0:00 [cpuhp/0]
+     15 ?        S      0:00 [cpuhp/1]
+     16 ?        S      0:00 [idle_inject/1]
+     17 ?        S      0:02 [migration/1]
+     18 ?        S      0:33 [ksoftirqd/1]
+     20 ?        I<     0:00 [kworker/1:0H-kblockd]
+     21 ?        S      0:00 [kdevtmpfs]
+     22 ?        I<     0:00 [netns]
+     23 ?        S      0:00 [rcu_tasks_kthre]
+     24 ?        S      0:00 [rcu_tasks_rude_]
+     25 ?        S      0:00 [rcu_tasks_trace]
+     26 ?        S      0:00 [kauditd]
+     28 ?        S      0:00 [khungtaskd]
+     29 ?        S      0:00 [oom_reaper]
+     30 ?        I<     0:00 [writeback]
+     31 ?        S      0:00 [kcompactd0]
+     32 ?        SN     0:00 [ksmd]
+     33 ?        SN     0:00 [khugepaged]
+     80 ?        I<     0:00 [kintegrityd]
+     81 ?        I<     0:00 [kblockd]
+     82 ?        I<     0:00 [blkcg_punt_bio]
+     84 ?        I<     0:00 [tpm_dev_wq]
+     85 ?        I<     0:00 [ata_sff]
+     86 ?        I<     0:00 [md]
+     87 ?        I<     0:00 [edac-poller]
+     88 ?        I<     0:00 [devfreq_wq]
+     89 ?        S      0:00 [watchdogd]
+     91 ?        I<     0:00 [pm_wq]
+     93 ?        S      0:06 [kswapd0]
+     94 ?        S      0:00 [ecryptfs-kthrea]
+     96 ?        I<     0:00 [kthrotld]
+     97 ?        S      0:00 [irq/24-pciehp]
+     98 ?        S      0:00 [irq/25-pciehp]
+     99 ?        S      0:00 [irq/26-pciehp]
+    100 ?        S      0:00 [irq/27-pciehp]
+    101 ?        S      0:00 [irq/28-pciehp]
+    102 ?        S      0:00 [irq/29-pciehp]
+    103 ?        S      0:00 [irq/30-pciehp]
+    104 ?        S      0:00 [irq/31-pciehp]
+    105 ?        S      0:00 [irq/32-pciehp]
+    106 ?        S      0:00 [irq/33-pciehp]
+    107 ?        S      0:00 [irq/34-pciehp]
+    108 ?        S      0:00 [irq/35-pciehp]
+    109 ?        S      0:00 [irq/36-pciehp]
+    110 ?        S      0:00 [irq/37-pciehp]
+    111 ?        S      0:00 [irq/38-pciehp]
+    112 ?        S      0:00 [irq/39-pciehp]
+    113 ?        S      0:00 [irq/40-pciehp]
+    114 ?        S      0:00 [irq/41-pciehp]
+    115 ?        S      0:00 [irq/42-pciehp]
+    116 ?        S      0:00 [irq/43-pciehp]
+    117 ?        S      0:00 [irq/44-pciehp]
+    118 ?        S      0:00 [irq/45-pciehp]
+    119 ?        S      0:00 [irq/46-pciehp]
+    120 ?        S      0:00 [irq/47-pciehp]
+    121 ?        S      0:00 [irq/48-pciehp]
+    122 ?        S      0:00 [irq/49-pciehp]
+    123 ?        S      0:00 [irq/50-pciehp]
+    124 ?        S      0:00 [irq/51-pciehp]
+    125 ?        S      0:00 [irq/52-pciehp]
+    126 ?        S      0:00 [irq/53-pciehp]
+    127 ?        S      0:00 [irq/54-pciehp]
+    128 ?        S      0:00 [irq/55-pciehp]
+    129 ?        I<     0:00 [acpi_thermal_pm]
+    130 ?        S      0:00 [scsi_eh_0]
+    131 ?        I<     0:00 [scsi_tmf_0]
+    132 ?        S      0:00 [scsi_eh_1]
+    133 ?        I<     0:00 [scsi_tmf_1]
+    135 ?        I<     0:00 [vfio-irqfd-clea]
+    136 ?        I<     0:00 [ipv6_addrconf]
+    146 ?        I<     0:00 [kstrp]
+    149 ?        I<     0:00 [zswap-shrink]
+    155 ?        I<     0:00 [charger_manager]
+    201 ?        I<     0:00 [mpt_poll_0]
+    202 ?        I<     0:00 [mpt/0]
+    203 ?        S      0:00 [scsi_eh_2]
+    204 ?        I<     0:00 [scsi_tmf_2]
+    205 ?        S      0:00 [scsi_eh_3]
+    206 ?        I<     0:00 [scsi_tmf_3]
+    207 ?        S      0:00 [scsi_eh_4]
+    208 ?        I<     0:00 [scsi_tmf_4]
+    209 ?        S      0:00 [scsi_eh_5]
+    210 ?        I<     0:00 [scsi_tmf_5]
+    211 ?        S      0:00 [scsi_eh_6]
+    212 ?        I<     0:00 [scsi_tmf_6]
+    213 ?        S      0:00 [scsi_eh_7]
+    214 ?        I<     0:00 [scsi_tmf_7]
+    215 ?        S      0:00 [scsi_eh_8]
+    216 ?        I<     0:00 [scsi_tmf_8]
+    217 ?        S      0:00 [scsi_eh_9]
+    218 ?        I<     0:00 [scsi_tmf_9]
+    219 ?        S      0:00 [scsi_eh_10]
+    220 ?        I<     0:00 [scsi_tmf_10]
+    221 ?        S      0:00 [scsi_eh_11]
+    222 ?        I<     0:00 [scsi_tmf_11]
+    223 ?        S      0:00 [scsi_eh_12]
+    224 ?        I<     0:00 [scsi_tmf_12]
+    225 ?        S      0:00 [scsi_eh_13]
+    226 ?        I<     0:00 [scsi_tmf_13]
+    227 ?        S      0:00 [scsi_eh_14]
+    228 ?        I<     0:00 [scsi_tmf_14]
+    229 ?        S      0:00 [scsi_eh_15]
+    230 ?        I<     0:00 [scsi_tmf_15]
+    231 ?        S      0:00 [scsi_eh_16]
+    232 ?        I<     0:00 [scsi_tmf_16]
+    233 ?        S      0:00 [scsi_eh_17]
+    234 ?        I<     0:00 [scsi_tmf_17]
+    235 ?        S      0:00 [scsi_eh_18]
+    236 ?        I<     0:00 [scsi_tmf_18]
+    237 ?        S      0:00 [scsi_eh_19]
+    238 ?        I<     0:00 [scsi_tmf_19]
+    239 ?        S      0:00 [scsi_eh_20]
+    240 ?        I<     0:00 [scsi_tmf_20]
+    241 ?        S      0:00 [scsi_eh_21]
+    242 ?        I<     0:00 [scsi_tmf_21]
+    243 ?        S      0:00 [scsi_eh_22]
+    244 ?        I<     0:00 [scsi_tmf_22]
+    245 ?        S      0:00 [scsi_eh_23]
+    246 ?        I<     0:00 [scsi_tmf_23]
+    247 ?        S      0:00 [scsi_eh_24]
+    248 ?        I<     0:00 [scsi_tmf_24]
+    249 ?        S      0:00 [scsi_eh_25]
+    250 ?        I<     0:00 [scsi_tmf_25]
+    251 ?        S      0:00 [scsi_eh_26]
+    252 ?        I<     0:00 [scsi_tmf_26]
+    253 ?        S      0:00 [scsi_eh_27]
+    254 ?        I<     0:00 [scsi_tmf_27]
+    255 ?        S      0:00 [scsi_eh_28]
+    256 ?        I<     0:00 [scsi_tmf_28]
+    257 ?        S      0:00 [scsi_eh_29]
+    258 ?        I<     0:00 [scsi_tmf_29]
+    259 ?        S      0:00 [scsi_eh_30]
+    260 ?        I<     0:00 [scsi_tmf_30]
+    261 ?        S      0:00 [scsi_eh_31]
+    262 ?        I<     0:00 [scsi_tmf_31]
+    290 ?        S      0:00 [scsi_eh_32]
+    291 ?        I<     0:00 [scsi_tmf_32]
+    292 ?        I<     0:04 [kworker/1:1H-kblockd]
+    295 ?        I<     0:03 [kworker/0:1H-kblockd]
+    318 ?        S      0:04 [jbd2/sda5-8]
+    319 ?        I<     0:00 [ext4-rsv-conver]
+    358 ?        S<s    0:03 /lib/systemd/systemd-journald
+    387 ?        Ss     0:00 /lib/systemd/systemd-udevd
+    388 ?        S      1:32 [irq/16-vmwgfx]
+    389 ?        I<     0:00 [ttm_swap]
+    396 ?        Ssl    0:00 vmware-vmblock-fuse /run/vmblock-fuse -o rw,subtype
+    402 ?        S<     0:00 [loop0]
+    413 ?        S<     0:00 [loop1]
+    418 ?        S<     0:01 [loop2]
+    420 ?        S<     0:05 [loop3]
+    422 ?        S<     0:00 [loop4]
+    445 ?        S<     0:00 [loop5]
+    446 ?        S<     0:00 [loop6]
+    447 ?        S<     0:00 [loop7]
+    450 ?        S<     0:00 [loop8]
+    451 ?        S<     0:00 [loop9]
+    453 ?        S<     0:00 [loop10]
+    454 ?        S<     0:00 [loop11]
+    455 ?        S<     0:00 [loop12]
+    456 ?        S<     0:00 [loop13]
+    460 ?        S<     0:00 [loop14]
+    462 ?        S<     0:00 [loop15]
+    463 ?        S<     0:00 [loop16]
+    464 ?        S<     0:00 [loop17]
+    475 ?        S<     0:00 [loop18]
+    478 ?        S<     0:00 [loop19]
+    481 ?        S<     0:00 [loop20]
+    548 ?        I<     0:00 [kworker/u257:1-hci0]
+    550 ?        I<     0:00 [kworker/u257:2-hci0]
+    586 ?        I<     0:00 [cryptd]
+    771 ?        Ss     0:01 /lib/systemd/systemd-resolved
+    772 ?        Ssl    0:00 /lib/systemd/systemd-timesyncd
+    803 ?        Ss     0:00 /usr/bin/VGAuthService
+    806 ?        Ssl    5:31 /usr/bin/vmtoolsd
+    841 ?        Ssl    0:05 /usr/lib/accountsservice/accounts-daemon
+    842 ?        Ss     0:02 /usr/sbin/acpid
+    845 ?        Ss     0:00 avahi-daemon: running [ubuntu.local]
+    846 ?        Ss     0:00 /usr/lib/bluetooth/bluetoothd
+    847 ?        Ss     0:00 /usr/sbin/cron -f
+    849 ?        Ss     0:01 /usr/bin/dbus-daemon --system --address=systemd: --
+    851 ?        Ssl    0:05 /usr/sbin/NetworkManager --no-daemon
+    859 ?        Ssl    0:06 /usr/sbin/irqbalance --foreground
+    862 ?        Ss     0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run
+    863 ?        Ssl    0:01 /usr/lib/policykit-1/polkitd --no-debug
+    867 ?        Ssl    0:00 /usr/sbin/rsyslogd -n -iNONE
+    868 ?        Ssl    0:19 /usr/lib/snapd/snapd
+    869 ?        Ssl    0:00 /usr/libexec/switcheroo-control
+    870 ?        Ss     0:02 /lib/systemd/systemd-logind
+    872 ?        Ssl    0:00 /usr/lib/udisks2/udisksd
+    873 ?        Ss     0:01 /sbin/wpa_supplicant -u -s -O /run/wpa_supplicant
+    874 ?        S      0:00 avahi-daemon: chroot helper
+    924 ?        Ssl    0:00 /usr/sbin/ModemManager --filter-policy=strict
+    930 ?        Ssl    3:00 /usr/bin/containerd
+    949 ?        Ssl    0:00 /usr/bin/python3 /usr/share/unattended-upgrades/una
+    954 ?        Ssl    0:00 /usr/sbin/gdm3
+   1025 ?        Ssl    0:23 /usr/bin/dockerd -H fd:// --containerd=/run/contain
+   1027 ?        Ssl    0:00 /usr/bin/whoopsie -f
+   1039 ?        Ss     0:02 /usr/sbin/kerneloops --test
+   1043 ?        SNsl   0:04 /usr/libexec/rtkit-daemon
+   1061 ?        Ss     0:02 /usr/sbin/kerneloops
+   1182 ?        Ssl    0:00 /usr/lib/upower/upowerd
+   1203 ?        S      0:00 bpfilter_umh
+   1218 ?        Ssl    0:00 /usr/libexec/colord
+   1589 ?        Sl     0:00 gdm-session-worker [pam/gdm-password]
+   1598 ?        Ss     0:00 /lib/systemd/systemd --user
+   1599 ?        S      0:00 (sd-pam)
+   1604 ?        Ssl    0:10 /usr/bin/pulseaudio --daemonize=no --log-target=jou
+   1606 ?        SNsl   0:00 /usr/libexec/tracker-miner-fs
+   1609 ?        Ss     0:01 /usr/bin/dbus-daemon --session --address=systemd: -
+   1612 ?        Sl     0:00 /usr/bin/gnome-keyring-daemon --daemonize --login
+   1629 ?        Ssl    0:00 /usr/libexec/gvfsd
+   1634 ?        Sl     0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f -o b
+   1643 ?        Ssl    0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+   1652 ?        S<     0:00 [krfcommd]
+   1653 tty2     Ssl+   0:00 /usr/lib/gdm3/gdm-x-session --run-script env GNOME_
+   1655 tty2     Sl+   41:36 /usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user
+   1657 ?        Ssl    0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+   1661 ?        Ssl    0:00 /usr/libexec/gvfs-goa-volume-monitor
+   1665 ?        Sl     0:00 /usr/libexec/goa-daemon
+   1672 ?        Sl     0:01 /usr/libexec/goa-identity-service
+   1679 ?        Ssl    0:17 /usr/libexec/gvfs-afc-volume-monitor
+   1684 ?        Ssl    0:00 /usr/libexec/gvfs-mtp-volume-monitor
+   1703 tty2     Sl+    0:00 /usr/libexec/gnome-session-binary --systemd --syste
+   1771 ?        Ss     0:01 /usr/bin/ssh-agent /usr/bin/im-launch env GNOME_SHE
+   1788 ?        Ssl    0:00 /usr/libexec/at-spi-bus-launcher
+   1793 ?        S      0:02 /usr/bin/dbus-daemon --config-file=/usr/share/defau
+   1799 ?        Ssl    0:00 /usr/libexec/gnome-session-ctl --monitor
+   1806 ?        Ssl    0:00 /usr/libexec/gnome-session-binary --systemd-service
+   1820 ?        Ssl   28:11 /usr/bin/gnome-shell
+   1839 ?        Sl     0:42 ibus-daemon --panel disable --xim
+   1843 ?        Sl     0:00 /usr/libexec/ibus-dconf
+   1844 ?        Sl     0:06 /usr/libexec/ibus-extension-gtk3
+   1848 ?        Sl     0:30 /usr/libexec/ibus-x11 --kill-daemon
+   1851 ?        Sl     0:00 /usr/libexec/ibus-portal
+   1861 ?        Sl     0:13 /usr/libexec/at-spi2-registryd --use-gnome-session
+   1864 ?        Ssl    0:00 /usr/libexec/xdg-permission-store
+   1868 ?        Sl     0:00 /usr/libexec/gnome-shell-calendar-server
+   1878 ?        Ssl    0:00 /usr/libexec/evolution-source-registry
+   1886 ?        Ssl    0:00 /usr/libexec/evolution-calendar-factory
+   1897 ?        Sl     0:00 /usr/libexec/dconf-service
+   1898 ?        Ssl    0:00 /usr/libexec/evolution-addressbook-factory
+   1911 ?        Sl     0:00 /usr/bin/gjs /usr/share/gnome-shell/org.gnome.Shell
+   1918 ?        Sl     0:00 /usr/libexec/gvfsd-trash --spawner :1.3 /org/gtk/gv
+   1933 ?        Ssl    0:00 /usr/libexec/gsd-a11y-settings
+   1934 ?        Ssl    0:02 /usr/libexec/gsd-color
+   1935 ?        Ssl    0:00 /usr/libexec/gsd-datetime
+   1936 ?        Ssl    0:04 /usr/libexec/gsd-housekeeping
+   1937 ?        Ssl    0:01 /usr/libexec/gsd-keyboard
+   1938 ?        Ssl    0:02 /usr/libexec/gsd-media-keys
+   1942 ?        Ssl    0:02 /usr/libexec/gsd-power
+   1943 ?        Ssl    0:00 /usr/libexec/gsd-print-notifications
+   1949 ?        Ssl    0:00 /usr/libexec/gsd-rfkill
+   1950 ?        Ssl    0:00 /usr/libexec/gsd-screensaver-proxy
+   1957 ?        Ssl    0:00 /usr/libexec/gsd-sharing
+   1958 ?        Ssl    0:00 /usr/libexec/gsd-smartcard
+   1962 ?        Ssl    0:00 /usr/libexec/gsd-sound
+   1967 ?        Sl     0:13 /usr/libexec/ibus-engine-simple
+   1969 ?        Ssl    0:00 /usr/libexec/gsd-usb-protection
+   1972 ?        Ssl    0:02 /usr/libexec/gsd-wacom
+   1990 ?        Ssl    0:00 /usr/libexec/gsd-wwan
+   1992 ?        Ssl    0:02 /usr/libexec/gsd-xsettings
+   1997 ?        Sl     0:03 /usr/libexec/evolution-data-server/evolution-alarm-
+   2007 ?        Sl     5:41 /usr/bin/vmtoolsd -n vmusr --blockFd 3
+   2010 ?        Sl     0:00 /usr/libexec/gsd-disk-utility-notify
+   2065 ?        Sl     0:15 /snap/snap-store/518/usr/bin/snap-store --gapplicat
+   2067 ?        Sl     0:00 /usr/libexec/gsd-printer
+   2086 ?        Ssl    0:00 /usr/libexec/xdg-document-portal
+   2615 ?        Ssl    0:00 /usr/libexec/glib-pacrunner
+   2667 ?        Ssl    0:00 /usr/libexec/gvfsd-metadata
+   2670 ?        Sl     0:08 update-notifier
+   3747 ?        Ss     0:00 /lib/systemd/systemd-networkd
+  13332 ?        Sl    23:54 /snap/atom/271/usr/share/atom/atom --executed-from=
+  13336 ?        S      0:00 /snap/atom/271/usr/share/atom/atom --type=zygote
+  13338 ?        S      0:00 /snap/atom/271/usr/share/atom/atom --type=zygote
+  13365 ?        Sl     2:53 /snap/atom/271/usr/share/atom/atom --type=gpu-proce
+  13373 ?        S      0:00 /snap/atom/271/usr/share/atom/atom --type=broker
+  13380 ?        Sl    12:49 /snap/atom/271/usr/share/atom/atom --type=renderer 
+  13553 ?        Sl     0:02 /snap/atom/271/usr/share/atom/atom --type=renderer 
+  20458 ?        Sl     0:00 /usr/libexec/gvfsd-network --spawner :1.3 /org/gtk/
+  20470 ?        Sl     0:00 /usr/libexec/gvfsd-dnssd --spawner :1.3 /org/gtk/gv
+  37902 ?        S      0:00 /bin/sh /snap/clion/139/bin/clion.sh
+  37957 ?        Sl     6:47 /snap/clion/139/jbr/bin/java -classpath /snap/clion
+  38008 ?        S      0:01 /snap/clion/139/bin/fsnotifier64
+  38858 ?        Ss     0:00 /usr/sbin/cupsd -l
+  38860 ?        Ssl    0:00 /usr/sbin/cups-browsed
+  38909 ?        I      0:00 [kworker/u256:0-events_power_efficient]
+  38913 ?        I      0:01 [kworker/1:0-events]
+  38918 ?        R      0:00 [kworker/u256:1-events_unbound]
+  38930 ?        I      0:00 [kworker/1:2-events]
+  39015 ?        I      0:00 [kworker/1:4-events]
+  39025 ?        Ssl    0:00 /usr/libexec/fwupd/fwupd
+  39549 ?        I      0:00 [kworker/u256:2-ext4-rsv-conversion]
+  39550 ?        I      0:00 [kworker/1:1-events]
+  39551 ?        I      0:00 [kworker/1:3-rcu_par_gp]
+  39570 ?        I      0:00 [kworker/0:1-events]
+  39571 ?        I      0:00 [kworker/0:4-events]
+  39572 ?        I      0:00 [kworker/1:5-events]
+  39573 ?        I      0:00 [kworker/1:6-events]
+  39574 ?        I      0:00 [kworker/1:7-events]
+  39575 ?        I      0:00 [kworker/1:8-events]
+  39576 ?        I      0:00 [kworker/1:9-events]
+  39577 ?        I      0:01 [kworker/1:10-events]
+  39824 ?        I      0:00 [kworker/0:5-events]
+  39825 ?        I      0:00 [kworker/0:6-events]
+  39826 ?        I      0:00 [kworker/0:7-events]
+  39827 ?        I      0:00 [kworker/0:8-events]
+  39828 ?        I      0:00 [kworker/0:9-events]
+  39829 ?        I      0:00 [kworker/0:10-events]
+  39830 ?        I      0:00 [kworker/0:11-events]
+  39832 ?        I      0:00 [kworker/0:13-events]
+  40094 ?        I      0:00 [kworker/1:11-events]
+  40391 ?        Sl     0:01 /snap/clion/139/bin/clang/linux/clangd -clion-mode 
+  40642 ?        I      0:00 [kworker/0:0-events]
+  40661 ?        Sl     0:00 /home/ridvan/BS_MET_Aufgabe/cmake-build-debug/BS_ME
+  40668 ?        S      0:00 sleep 10
+  40670 ?        R      0:00 /usr/lib/firefox/firefox
+  40671 ?        S      0:00 sleep 4
+  40674 ?        R      0:00 ps ax
+Der Prozess 40674 hat 42 ms gebraucht.
+Longest process with PID: 40674 //Duration: 42 ms.
+Shortest process with PID 40672 //Duration: 3 ms.
+Der Prozess 40671 hat 4003 ms gebraucht.
+Longest process with PID: 40671 //Duration: 4003 ms.
+Shortest process with PID 40672 //Duration: 3 ms.
+Der Prozess 40668 hat 10006 ms gebraucht.
+Longest process with PID: 40668 //Duration: 10006 ms.
+Shortest process with PID 40672 //Duration: 3 ms.
+Der Prozess 40670 hat 18907 ms gebraucht.
+Longest process with PID: 40670 //Duration: 18907 ms.
+Shortest process with PID 40672 //Duration: 3 ms.
+
